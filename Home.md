@@ -8,6 +8,7 @@ The Save Game Free contains features that help you in the save and load process 
 - Powerful
 - Fast
 - Lightweight
+- Custom Serializer
 
 ## How to start?
 Easily in your script when your game gets initialized like (Manager e.g. GameManager):
@@ -60,5 +61,8 @@ public class GameManager : MonoBehaviour
 
 ## I Have Issues where to say them?
 Easily go to [Github Issues](https://github.com/EmpireAssets/SaveGameFree/issues) and file your issue.
+
+## I Need Custom Serializer
+If you need a custom serializer go [here](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Create-Custom-Serializer%3F).
 
 Have a good day!

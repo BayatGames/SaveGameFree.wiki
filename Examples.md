@@ -4,7 +4,7 @@ Here we just say examples and you done them.
 
 If you need an extra example just send me an email or join me on chat channels:
 
-Email: [hasanbayat1393@gmail.com](mailto:hasanbayat1393@gmail.com?Subjcet="I Need an example")
+Email: hasanbayat1393@gmail.com
 
 Facebook: [EmpireAssets Page](https://www.facebook.com/EmpireAssets-277386306024083/)
 

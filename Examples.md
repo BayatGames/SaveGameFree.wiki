@@ -265,7 +265,7 @@ public class JsonNetSerializer : ISerializer
 	// It called when the Save Game Free wants to save data
 	public void Serialize ( object obj, string filePath )
 	{
-		string data = JsonConvert.SerializeObject ( product );
+		string data = JsonConvert.SerializeObject ( obj );
 		try
 		{
 			if ( !File.Exists ( filePath ) )

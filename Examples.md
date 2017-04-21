@@ -360,3 +360,33 @@ public class Example : MonoBehaviour
 As you can see we added our serializer as a parameter to the Save Game Free.
 
 Now we can serialize anything in JSON without any problem.
+
+## How to Serialize Dictionary?
+In C# dictionaries aren't serializable, for some reasons.
+
+So Developers created a new class named `SerializableDictionary`.
+
+You can find this class script in the below links:
+
+[Finally, a serializable dictionary for Unity! (extracted from System.Collections.Generic)](https://forum.unity3d.com/threads/finally-a-serializable-dictionary-for-unity-extracted-from-system-collections-generic.335797/)
+
+[SerializableDictionary](https://github.com/neuecc/SerializableDictionary)
+
+[ObjectDictionary.cs](https://gist.github.com/efranford/4245574)
+
+Now replace your dictionary object with one these classes:
+
+```csharp
+Dictionary<string, int> moneys;
+// Replace with
+SerializableDictionary<string, int> moneys;
+```
+
+Now you can serialize dictionaries as well as list.
+
+## License
+MIT @ Bayat :rocket:
+
+Thanks.
+
+Made with :heart: by Bayat

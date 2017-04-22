@@ -11,7 +11,7 @@ Get SaveGameFree:
 
 Now, go to unity and right click in your project panel create a new c# script with JSONNetSerializer and open it.
 
-Then download **JSON.Net** form [here](http://www.newtonsoft.com/json). because it is our best JSON serializer.
+Then download **JSON.Net** form [here](http://www.newtonsoft.com/json) (but it is better to [use SaladLab](SaladLab/Json.Net.Unity3D)). because it is our best JSON serializer.
 
 Back to unity and create a folder named "**Plugins**" and import the JSON.Net DLL file in there.
 

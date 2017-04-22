@@ -230,7 +230,7 @@ Now when we try to save and then load data it doesn't load anything, but why?
 
 It is because of the Unity JSON Serializer, Unity json does not supports lists and arrays in json so we use a better json library for serializing our data in json format so we have several choices:
 
-[Json.NET](http://www.newtonsoft.com/json) I recommend it.
+[Json.NET](http://www.newtonsoft.com/json) I recommend it. Get it via [SaladLab/Json.Net.Unity3D](https://github.com/SaladLab/Json.Net.Unity3D) because the default Json.Net binary file (.dll) has issues for stripping and il2cpp, so download it from here.
 
 [ServiceStack](https://servicestack.net/text) it is cool.
 

@@ -70,7 +70,7 @@ namespace SaveGameFree.Serializers
 		/// Deserialize object from the specified filePath.
 		/// </summary>
 		/// <param name="filePath">File path.</param>
-		public T Deserialize<T> ( string filePath ) where T : new()
+		public T Deserialize<T> ( string filePath )
 		{
 			try
 			{
@@ -83,7 +83,7 @@ namespace SaveGameFree.Serializers
 			{
 				Debug.LogException ( ex );
 			}
-			return new T ();
+			return default(T);
 		}
 
 		#endregion

@@ -59,10 +59,29 @@ public class GameManager : MonoBehaviour
 }
 ```
 
-## I Have Issues where to say them?
-Easily go to [Github Issues](https://github.com/EmpireAssets/SaveGameFree/issues) and file your issue.
+## Tutorials
+[How to Create Custom Serializer?](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Create-Custom-Serializer%3F)
 
-## I Need Custom Serializer
-If you need a custom serializer go [here](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Create-Custom-Serializer%3F).
+[How to Use Serializer?](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Use-Serializer%3F)
 
-Have a good day!
+[How to Create Level System?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-create-level-system)
+
+[How to Serialize List?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-serialize-list)
+
+[How to Serialize Dictionary?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-serialize-dictionary)
+
+## Resources
+[:book: Issues](https://github.com/EmpireAssets/SaveGameFree/issues) and file your issue.
+
+[:sparkles: Asset Store](https://www.assetstore.unity3d.com/#!/content/81519)
+
+[:rocket: Itch.io](https://bayat.itch.io/save-game-free)
+
+[:fire: Releases](https://github.com/EmpireAssets/SaveGameFree/releases)
+
+[:checkered_flag: Development Board](https://trello.com/b/lg9h77j9/empireassets-packages)
+
+## License
+MIT @ [Bayat](https://github.com/EmpireWorld)
+
+Made with :heart: by [Bayat](https://github.com/EmpireWorld)

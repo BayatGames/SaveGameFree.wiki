@@ -1,6 +1,7 @@
 Welcome to the Save Game Free wiki!
 Here you will learn how to use the save game free in your unity games.
-## Why should i use this?
+
+## Features
 The Save Game Free contains features that help you in the save and load process like:
 - Simplicity
 - Free to Use
@@ -10,7 +11,7 @@ The Save Game Free contains features that help you in the save and load process 
 - Lightweight
 - Custom Serializer
 
-## How to start?
+## Getting Started
 Easily in your script when your game gets initialized like (Manager e.g. GameManager):
 
 ```csharp

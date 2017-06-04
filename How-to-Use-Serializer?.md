@@ -26,7 +26,7 @@ Saver.Load ( "myData", new XmlSerializer () );
 **Note**: Make sure to include `using SaveGameFree.Serializers;` at top of your script if you are using Save and Load serializer.
 
 ### JSON Serialization
-```
+```csharp
 Saver.Initialize ( FormatType.JSON );
 ```
 
@@ -43,7 +43,7 @@ Saver.Load ( "myData", new JsonSerializer () );
 **Note**: Make sure to include `using SaveGameFree.Serializers;` at top of your script if you are using Save and Load serializer.
 
 ### Binary Serialization
-```
+```csharp
 Saver.Initialize ( FormatType.Binary );
 ```
 

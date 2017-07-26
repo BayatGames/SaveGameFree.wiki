@@ -1,88 +1,62 @@
 Welcome to the Save Game Free wiki!
-Here you will learn how to use the save game free in your unity games.
+
+Here you will learn how to use the save game free in your awesome games.
 
 ## Features
-The Save Game Free contains features that help you in the save and load process like:
-- Simplicity
-- Free to Use
+
+The below features made Save Game Free excellent:
+
+- Cross Platform (Windows, Linux, Mac OS X, Android, iOS, tvOS, SamsungTV, WebGL, ...)
+- Auto Save
+- Web Support
+- Encryption
 - Easy to Use
-- Powerful
-- Fast
-- Lightweight
-- Custom Serializer
+- Simple but Powerful yet
 
 ## Getting Started
-Easily in your script when your game gets initialized like (Manager e.g. GameManager):
+
+Here is a simple usage of Save Game Free:
 
 ```csharp
-using System;
+SaveGame.Save<int> ( "score", score );
+```
+
+and the full is:
+
+```csharp
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-using SaveGameFree;
+using BayatGames.SaveGameFree;
 
-public class GameManager : MonoBehaviour
-{
+public class SimpleUsage : MonoBehaviour {
 
-	public const string MY_GAME_DATA_FILE_NAME = "myGameData";
+	public int score;
 
-	[Serializable]
-	public class MyGameData
-	{
-		public int score = 0;
-		public string playerName = "";
-	}
+	void OnApplicationQuit () {
 
-	public MyGameData myGameData;
+		SaveGame.Save<int> ( "score", score );
 
-	void Awake ()
-	{
-		Saver.OnSaved += Saver_OnSaved;
-		Saver.OnLoaded += Saver_OnLoaded;
-
-		Saver.InitializeDefault ();
-		myGameData = Saver.Load<MyGameData> ( MY_GAME_DATA_FILE_NAME );
-	}
-
-	void Saver_OnLoaded ( object obj )
-	{
-		MyGameData myGameDataLocal = obj as MyGameData;
-		Debug.LogFormat ( "Loaded Succescully: {0}", myGameDataLocal );
-	}
-
-	void Saver_OnSaved ( object obj )
-	{
-		MyGameData myGameDataLocal = obj as MyGameData;
-		Debug.LogFormat ( "Saved Succescully: {0}", myGameDataLocal );
 	}
 
 }
 ```
 
-## Tutorials
-[How to Create Custom Serializer?](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Create-Custom-Serializer%3F)
-
-[How to Use Serializer?](https://github.com/EmpireAssets/SaveGameFree/wiki/How-to-Use-Serializer%3F)
-
-[How to Create Level System?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-create-level-system)
-
-[How to Serialize List?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-serialize-list)
-
-[How to Serialize Dictionary?](https://github.com/EmpireAssets/SaveGameFree/wiki/Examples#how-to-serialize-dictionary)
-
 ## Resources
-[:book: Issues](https://github.com/EmpireAssets/SaveGameFree/issues) and file your issue.
 
-[:sparkles: Asset Store](https://www.assetstore.unity3d.com/#!/content/81519)
+[:book: Examples](https://github.com/BayatGames/SaveGameFree/wiki/Examples)
 
-[:rocket: Itch.io](https://bayat.itch.io/save-game-free)
+[:sparkles: Write Review](https://www.assetstore.unity3d.com/#!/content/81519)
 
-[:fire: Releases](https://github.com/EmpireAssets/SaveGameFree/releases)
+[:fire: Community Thread](https://forum.unity3d.com/threads/released-empireassets-save-game-free.457658/)
 
-[:checkered_flag: Development Board](https://trello.com/b/lg9h77j9/empireassets-packages)
+[:heart: Contribute to us](https://github.com/BayatGames/SaveGameFree/blob/master/CONTRIBUTING.md)
+
+[:rocket: Add your Game to our Showcase](https://github.com/BayatGames/SaveGameFree/wiki/Showcase)
 
 ## License
-MIT @ [Bayat](https://github.com/EmpireWorld)
 
-Made with :heart: by [Bayat](https://github.com/EmpireWorld)
+MIT @ [Bayat Games](https://github.com/BayatGames)
+
+Made with :heart: by [Bayat Games](https://github.com/BayatGames)

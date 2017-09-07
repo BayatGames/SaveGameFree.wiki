@@ -45,6 +45,8 @@ public class SimpleUsage : MonoBehaviour {
 
 ## Resources
 
+[:book: Read the API Documentation](https://github.com/BayatGames/SaveGameFree/wiki/API)
+
 [:book: Examples](https://github.com/BayatGames/SaveGameFree/wiki/Examples)
 
 [:sparkles: Write Review](https://www.assetstore.unity3d.com/#!/content/81519)

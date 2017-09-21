@@ -56,14 +56,22 @@ public class LevelManager : MonoBehaviour
 		{
 			m_Levels.Add ( i, new Level () );
 		}
-
-		// Loading levels, if not exists we will use the default levels
-		SaveGame.Load<Dictionary<int, Level>> ( "levels" );
+                Load ();
 	}
 
 	void OnApplicationQuit ()
 	{
+		Save ();
+	}
+
+	void Save ()
+	{
 		SaveGame.Save<Dictionary<int, Level>> ( "levels", m_Levels );
+	}
+
+	void Load ()
+	{
+		m_Levels = SaveGame.Load<Dictionary<int, Level>> ( "levels" );
 	}
 
 	public void SetLevelUnlocked ( int id, bool unlock )
